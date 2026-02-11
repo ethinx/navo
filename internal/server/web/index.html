@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>navo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">navo</div>
+    <div class="status" id="status"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="search">
+        <input id="sidebar-search" type="text" placeholder="Search namespaces" />
+        <button id="sidebar-refresh" class="secondary">Refresh</button>
+      </div>
+      <div class="breadcrumb">
+        <button id="back-btn" class="secondary hidden">Back</button>
+        <span id="breadcrumb-title">Root</span>
+      </div>
+      <div class="tree-actions">
+        <button id="tree-add" class="secondary">Add</button>
+        <button id="tree-del" class="secondary" disabled>Delete</button>
+      </div>
+      <div id="tree" class="tree"></div>
+    </aside>
+
+    <main class="content">
+      <section class="panel editor">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span class="label">Role</span>
+            <span id="current-role" class="value">(none)</span>
+          </div>
+          <div class="panel-actions">
+            <button id="role-reload" class="secondary" disabled>Reload</button>
+            <button id="role-save" disabled>Save</button>
+          </div>
+        </div>
+        <textarea id="role-content" placeholder="Select a role to view or edit its content" disabled></textarea>
+      </section>
+
+      <section class="panel expand">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span class="label">Expanded Hosts</span>
+            <span id="expand-count" class="value"></span>
+          </div>
+        </div>
+        <pre id="expand-output"></pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
